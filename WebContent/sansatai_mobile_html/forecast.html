@@ -1,0 +1,153 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko" xml:lang="ko"> 
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>산사태 정보 시스템</title>
+
+<link type="text/css" href="../css/sansatai_mobile_main.css" rel="stylesheet">
+
+<script type="text/javascript" src="../js/jquery-3.6.0.min.js"></script><!-- jquery-1.11.1.min.js -->
+<script type="text/javascript" src="../js/jquery-ui.js"></script>
+<script type="text/javascript" src="../js/sansatai_mobile_main_script.js"></script>
+</head>
+
+<body>
+    <div id="wrapper">
+        <div id="header">
+            <ul>
+                <li><a href="../sansatai_mobile_html/system_main.html"><img src="../images/mhms/sansatai/logo_stat.png"></a></li>
+                <li><a href="../sansatai_mobile_html/Forecast_Information.html">예측정보</a></li>
+                <li><a href="../sansatai_mobile_html/live_risk.html">실시간<br>산사태위험도</a></li>
+                <li class="active"><a href="../sansatai_mobile_html/forecast.html">예보발령</a></li>
+                <li><a href="../sansatai_mobile_html/forest_catchment.html">산림유역</a></li>
+            </ul>
+        </div>
+        <ul class="topBtn sub">
+            <li class="leftBtn on">목록조회</li>
+            <li class="rightBtn">지도조회</li>
+        </ul>
+        <!-- forecast_inventory -->
+        <section class="sec_1 forecast_inventory on">
+            <div class="slect_contents">
+                <div class="column_2">
+                    <label>발령일자</label>
+                    <input required="" type="text" placeholder="시작일" onfocus="(this.type='date')"/>                    
+                    <input required="" type="text" placeholder="종료일" onfocus="(this.type='date')"/>                    
+                </div>
+                <div class="column_1">
+                    <label>예보상태</label>
+                    <select name="">
+                        <option>전체</option>
+                    </select>
+                </div>
+                <div class="column_2">
+                    <label>행정구역</label>
+                    <select name="">
+                        <option>광역시도</option>
+                    </select>
+                    <select class="mar_r_0" name="">
+                        <option>시군구</option>
+                    </select>
+                </div>
+                <div class="column_1">
+                    <label>예보종류</label>
+                    <select name="">
+                        <option>전체</option>
+                    </select>
+                </div>
+                <div class="column_1">
+                    <label>작성자</label>
+                    <input type="text" placeholder="홍길동">
+                </div>
+                <button class="blueSearch">검색</button>
+            </div>
+            <div class="inquiry">
+                <div>
+                    <table>
+                        <thead>
+                            <tr class="bottom_line">
+                                <th class="pd8 c1">행정구역</th>
+                                <th>예보종류</th>
+                                <th>예측일시</th>
+                                <th>발령일시</th>
+                                <th>해제일시</th>
+                                <th>예보상태</th>
+                            </tr>        
+                        </thead>
+                    </table>
+                </div>
+                <div>
+                    <table>
+                        <tr class="click_row"><td class="c1">대전광역시 대덕구</td><td>주의보</td><td>-</td><td>2023-06-12<br>09:39</td><td>-</td><td>발령</td></tr>
+                        <tr class="click_row"><td>대전광역시 대덕구</td><td>주의보</td><td>-</td><td>2023-06-12<br>09:39</td><td>-</td><td>발령</td></tr>
+                        <tr class="click_row"><td>대전광역시 대덕구</td><td>주의보</td><td>-</td><td>2023-06-12<br>09:39</td><td>-</td><td>발령</td></tr>
+                        <tr class="click_row"><td>대전광역시 대덕구</td><td>주의보</td><td>-</td><td>2023-06-12<br>09:39</td><td>-</td><td>발령</td></tr>
+                        <tr class="click_row"><td>대전광역시 대덕구</td><td>주의보</td><td>-</td><td>2023-06-12<br>09:39</td><td>-</td><td>발령</td></tr>
+                        <tr class="click_row"><td>대전광역시 대덕구</td><td>주의보</td><td>-</td><td>2023-06-12<br>09:39</td><td>-</td><td>발령</td></tr>
+                        <tr class="click_row"><td>대전광역시 대덕구</td><td>주의보</td><td>-</td><td>2023-06-12<br>09:39</td><td>-</td><td>발령</td></tr>
+                        <tr class="click_row"><td>대전광역시 대덕구</td><td>주의보</td><td>-</td><td>2023-06-12<br>09:39</td><td>-</td><td>발령</td></tr>
+                        <tr class="click_row"><td>대전광역시 대덕구</td><td>주의보</td><td>-</td><td>2023-06-12<br>09:39</td><td>-</td><td>발령</td></tr>
+                    </table>    
+                </div>
+            </div>
+            <div class="navi">
+                <table>
+                    <tr>
+                        <td><img src="../images/mhms/sansatai/pgm2.png"></td>
+                        <td><img src="../images/mhms/sansatai/pgm1.png"></td>
+                        <td class="on">1</td>
+                        <td>2</td>
+                        <td>3</td>
+                        <td>4</td>
+                        <td>5</td>
+                        <td>6</td>
+                        <td>7</td>
+                        <td>8</td>
+                        <td><img src="../images/mhms/sansatai/pgm2.png"></td>
+                        <td><img src="../images/mhms/sansatai/pgm1.png"></td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+
+        <!-- forecast_map -->
+        <section class="sec_2 forecast_map">
+            <div class="map_content"></div>
+            <div class="top_date">
+                <ul>
+                    <li>군산시 나포면</li>
+                    <li>2023-06-16 12시 기준</li>
+                </ul>    
+            </div>
+            <div class="location_search">
+                <input placeholder="위치 검색" type="search">
+                <button onclick="$('.location_search').toggleClass('on')"><img src="../images/mhms/sansatai/location.png"></button>
+            </div>
+            <div class="legend"> 
+                <div class="whiteBox">
+                    <div class="title">산사태예보</div>
+                    <div class="info">
+                        <ul>
+                            <li>주의보</li>
+                            <li>경보</li>
+                        </ul>
+                    </div>
+                </div>
+                <button class="legendBtn" onclick="$('.legend').toggleClass('on')"></button>    
+            </div>
+            <div class="detail_info">
+                <div>
+                    <p>예보 발령</p>
+                    <ul>
+                        <li>예보종류 &nbsp;:&nbsp; 주의보</li>
+                        <li>발령지역 &nbsp;:&nbsp; 대전광역시 대덕구</li>
+                        <li>발령일시 &nbsp;:&nbsp; 2023-06-12 15:51</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>    
+</body>
+</html>

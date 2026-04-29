@@ -1,0 +1,144 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko" xml:lang="ko"> 
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>산사태 정보 시스템</title>
+
+<link type="text/css" href="../css/sansatai_mobile_main.css" rel="stylesheet">
+
+<script type="text/javascript" src="../js/jquery-3.6.0.min.js"></script><!-- jquery-1.11.1.min.js -->
+<script type="text/javascript" src="../js/jquery-ui.js"></script>
+<script type="text/javascript" src="../js/sansatai_mobile_main_script.js"></script>
+</head>
+
+<body>
+    <div id="wrapper">
+        <div id="header">
+            <ul>
+                <li><a href="../sansatai_mobile_html/system_main.html"><img src="../images/mhms/sansatai/logo_stat.png"></a></li>
+                <li><a href="../sansatai_mobile_html/Forecast_Information.html">예측정보</a></li>
+                <li class="active"><a href="../sansatai_mobile_html/live_risk.html">실시간<br>산사태위험도</a></li>
+                <li><a href="../sansatai_mobile_html/forecast.html">예보발령</a></li>
+                <li><a href="../sansatai_mobile_html/forest_catchment.html">산림유역</a></li>
+            </ul>
+        </div>
+        <ul class="topBtn sub">
+            <li class="leftBtn on">목록조회</li>
+            <li class="rightBtn">지도조회</li>
+        </ul>
+        <!-- risk_map -->
+        <section class="sec_1 risk_map on">
+            <div class="map_content"></div>
+            <div class="check_input">
+                <ul>
+                    <li><input id="check_1" type="checkbox"><label for="check_1">실시간산사태위험도</label></li>
+                    <li><input id="check_2" type="checkbox"><label for="check_2">행정구역별산사태위험도</label></li>
+                    <li><input id="check_3" type="checkbox"><label for="check_3">산사태위험지도</label></li>
+                    <li><input id="check_4" type="checkbox"><label for="check_4">KLES현황</label></li>
+                </ul>
+            </div>
+            <div class="top_date">
+                <ul>
+                    <li>군산시 나포면</li>
+                    <li>2023-06-16 12시 기준</li>
+                </ul>    
+            </div>
+            <div class="location_search">
+                <input placeholder="위치 검색" type="search">
+                <button onclick="$('.location_search').toggleClass('on')"><img src="../images/mhms/sansatai/location.png"></button>
+            </div>
+            <div class="legend"> 
+                <div class="whiteBox">
+                    <div class="title">실시간<br>산사태위험도</div>
+                    <div class="info one">
+                        <ul>
+                            <li>1등급</li>
+                            <li>2등급</li>
+                            <li>3등급</li>
+                            <li>4등급</li>
+                            <li>5등급</li>
+                        </ul>
+                    </div>
+                </div>
+                <button class="legendBtn" onclick="$('.legend').toggleClass('on')"></button>    
+            </div>
+        </section>
+
+        <!-- risk_list -->
+        <section class="sec_2 risk_list">
+            <div class="title">실시간 산사태 위험도 24시간 조회</div>
+            <div class="slect_contents">
+                <div class=" column_2">
+                    <label>분석일시</label>
+                    <input type="date">
+                    <select name="">
+                        <option>1시</option>
+                        <option>2시</option>
+                        <option>3시</option>
+                        <option>4시</option>
+                        <option>5시</option>
+                        <option>6시</option>
+                    </select>
+                </div>
+                <button class="blueSearch">검색</button>
+            </div>
+            <div class="click_img">
+                <table>
+                    <tr class="img_r1">
+                        <td class="click_row"></td>
+                        <td class="click_row"></td>
+                        <td class="click_row"></td>
+                    </tr>
+                    <tr>
+                        <td>2023-06-17</td>
+                        <td>2023-06-17</td>
+                        <td>2023-06-17</td>
+                    </tr>
+                    <tr class="img_r2">
+                        <td class="click_row"></td>
+                        <td class="click_row"></td>
+                        <td class="click_row"></td>
+                    </tr>
+                    <tr>
+                        <td>2023-06-17</td>
+                        <td>2023-06-17</td>
+                        <td>2023-06-17</td>
+                    </tr>
+                    <tr class="img_r3">
+                        <td class="click_row"></td>
+                        <td class="click_row"></td>
+                        <td class="click_row"></td>
+                    </tr>
+                    <tr>
+                        <td>2023-06-17</td>
+                        <td>2023-06-17</td>
+                        <td>2023-06-17</td>
+                    </tr>
+                    <tr class="img_r4">
+                        <td class="click_row"></td>
+                        <td class="click_row"></td>
+                        <td class="click_row"></td>
+                    </tr>
+                    <tr>
+                        <td>2023-06-17</td>
+                        <td>2023-06-17</td>
+                        <td>2023-06-17</td>
+                    </tr>
+                    <tr class="img_r5">
+                        <td class="click_row"></td>
+                        <td class="click_row"></td>
+                        <td class="click_row"></td>
+                    </tr>
+                    <tr>
+                        <td>2023-06-17</td>
+                        <td>2023-06-17</td>
+                        <td>2023-06-17</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+    </div>    
+</body>
+</html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko" xml:lang="ko"> 
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>산사태 정보 시스템</title>
+
+<link type="text/css" href="../css/sansatai_mobile_main.css" rel="stylesheet">
+
+<script type="text/javascript" src="../js/jquery-3.6.0.min.js"></script><!-- jquery-1.11.1.min.js -->
+<script type="text/javascript" src="../js/jquery-ui.js"></script>
+<script type="text/javascript" src="../js/sansatai_mobile_main_script.js"></script>
+</head>
+
+<body>
+    <div id="wrapper">
+        <div id="header">
+            <ul>
+                <li><a href="../sansatai_mobile_html/system_main.html"><img src="../images/mhms/sansatai/logo_stat.png"></a></li>
+                <li class="active"><a href="../sansatai_mobile_html/Forecast_Information.html">예측정보</a></li>
+                <li><a href="../sansatai_mobile_html/live_risk.html">실시간<br>산사태위험도</a></li>
+                <li><a href="../sansatai_mobile_html/forecast.html">예보발령</a></li>
+                <li><a href="../sansatai_mobile_html/forest_catchment.html">산림유역</a></li>
+            </ul>
+        </div>
+        <ul class="topBtn sub">
+            <li class="leftBtn on">목록조회</li>
+            <li class="rightBtn">지도조회</li>
+        </ul>
+        <!-- kles -->
+        <section class="sec_1 kles on">
+            <div class="map_content"></div>
+            <div class="top_date">
+                <ul>
+                    <li>군산시 나포면</li>
+                    <li>2023-06-16 12시 기준</li>
+                </ul>    
+            </div>
+            <div class="location_search">
+                <input placeholder="위치 검색" type="search">
+                <button onclick="$('.location_search').toggleClass('on')"><img src="../images/mhms/sansatai/location.png"></button>
+            </div>
+            <div class="switchBtn">
+                <div class="gridBtn">
+                    <label>KLES</label>
+                    <input role="switch" type="checkbox">
+                </div>
+                <div class="gridBtn">
+                    <label>시군구</label>
+                    <input role="switch" type="checkbox">
+                </div>
+            </div>
+            <div class="legend"> 
+                <div class="whiteBox">
+                    <div class="title">범례</div>
+                    <div class="info">
+                        <p class="sub_title">예측 읍면동</p>
+                        <ul>
+                            <li>주의보</li>
+                            <li>경보</li>
+                        </ul>
+                    </div>
+                    <div class="info">
+                        <p class="sub_title">탱크 저류비율</p>
+                        <ul>
+                            <li>100% 이상</li>
+                            <li>80 ~ 100%</li>
+                            <li>60 ~ 80%</li>
+                            <li>40 ~ 60%</li>
+                            <li>40% 이하</li>
+                        </ul>
+                    </div>
+                    <p class="info sub_title">격자크기 1km</p>
+                </div>
+                <button class="legendBtn" onclick="$('.legend').toggleClass('on')"></button>    
+            </div>
+        </section>
+        
+        <!-- kles_list -->
+        <section class="sec_2 kles_list">
+            <div class="slect_contents">
+                <div class="column_3">
+                    <label>행정구역</label>
+                    <select name="">
+                        <option>광역시도</option>
+                    </select>
+                    <select name="">
+                        <option>시/군/구</option>
+                    </select>
+                    <select name="">
+                        <option>읍/면/동</option>
+                    </select>
+                </div>
+                <div class="column_1">
+                    <label>정렬기준</label>
+                    <select name="">
+                        <option>예측 저류비율</option>
+                    </select>
+                </div>
+                <div class="column_1">
+                    <label>서비스</label>
+                    <select name="">
+                        <option>2015 이후</option>
+                    </select>
+                </div>
+                <button class="blueSearch">검색</button>
+            </div>
+            <div class="inquiry i1">
+                <div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th class="c1" rowspan="2">탱크ID</th>
+                                <th rowspan="2">권역ID</th>
+                                <th rowspan="2">주의보<br>기준</th>
+                                <th rowspan="2">경보<br>기준</th>
+                                <th colspan="3" class="pd4">2023년 6월 1일 13시<br>(실황)</th>
+                                <th colspan="3">2023년 6월 1일 14시<br>(1시간예측)</th>
+                            </tr>
+                            <tr class="bottom_line">
+                                <th>비율</th>
+                                <th>저류량</th>
+                                <th>강우량</th>
+                                <th>비율</th>
+                                <th>저류량</th>
+                                <th>강우량</th>
+                            </tr>    
+                        </thead>
+                    </table>
+                </div>
+                <div>
+                    <table>
+                        <!-- tr 13 -->
+                        <tr class="click_popUp"><td class="c1">674437</td><td>4-1</td><td>104</td><td>130</td><td>251</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                        <tr class="click_popUp"><td>674437</td><td>4-1</td><td>104</td><td>130</td><td>251</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                        <tr class="click_popUp"><td>674437</td><td>4-1</td><td>104</td><td>130</td><td>251</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                        <tr class="click_popUp"><td>674437</td><td>4-1</td><td>104</td><td>130</td><td>251</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                        <tr class="click_popUp"><td>674437</td><td>4-1</td><td>104</td><td>130</td><td>251</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                        <tr class="click_popUp"><td>674437</td><td>4-1</td><td>104</td><td>130</td><td>251</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                        <tr class="click_popUp"><td>674437</td><td>4-1</td><td>104</td><td>130</td><td>251</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                        <tr class="click_popUp"><td>674437</td><td>4-1</td><td>104</td><td>130</td><td>251</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                        <tr class="click_popUp"><td>674437</td><td>4-1</td><td>104</td><td>130</td><td>251</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                        <tr class="click_popUp"><td>674437</td><td>4-1</td><td>104</td><td>130</td><td>251</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                        <tr class="click_popUp"><td>674437</td><td>4-1</td><td>104</td><td>130</td><td>251</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                        <tr class="click_popUp"><td>674437</td><td>4-1</td><td>104</td><td>130</td><td>251</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                        <tr class="click_popUp"><td>674437</td><td>4-1</td><td>104</td><td>130</td><td>251</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                    </table>        
+                </div>
+            </div>
+            <div class="navi">
+                <table>
+                    <tr>
+                        <td><img src="../images/mhms/sansatai/pgm2.png"></td>
+                        <td><img src="../images/mhms/sansatai/pgm1.png"></td>
+                        <td class="on">1</td>
+                        <td>2</td>
+                        <td>3</td>
+                        <td>4</td>
+                        <td>5</td>
+                        <td>6</td>
+                        <td>7</td>
+                        <td>8</td>
+                        <td><img src="../images/mhms/sansatai/pgm2.png"></td>
+                        <td><img src="../images/mhms/sansatai/pgm1.png"></td>
+                    </tr>
+                </table>
+            </div>
+            <div class="popup_overlay">
+                <div class="content">
+                    <div class="title">
+                        <div>
+                            <div>탱크모델 상세정보</div>
+                            <button class="popup_esc"></button>    
+                        </div>
+                    </div>
+                    <div class="popup_inquiry">
+                        <p>• 탱크ID : 674437</ㅣ>
+                            <p>• 해당 행정구역</p>
+                            <div class="inquiry i2">
+                                <div>
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>광역시/도</th>
+                                                <th>시/군/구</th>
+                                                <th>읍/면/동</th>
+                                            </tr>        
+                                        </thead>
+                                    </table>
+                                </div>
+                                <div>
+                                    <table>
+                                        <tr>
+                                            <td>경상북도</td>
+                                            <td>영주시</td>
+                                            <td>순흥면</td>
+                                        </tr>
+                                    </table>
+                                    </div>
+                            </div>
+                            <p>• 강우정보</p>
+                            <div class="inquiry i3">
+                                <div>
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th class="c1" rowspan="2">강우일시</th>
+                                                <th colspan="3">실황</th>
+                                                <th colspan="3">1시간 예측</th>
+                                            </tr>
+                                            <tr class="bottom_line">
+                                                <th>비율</th>
+                                                <th>저류량</th>
+                                                <th>강우량</th>
+                                                <th>비율</th>
+                                                <th>저류량</th>
+                                                <th>강우량</th>
+                                            </tr>        
+                                        </thead>
+                                    </table>
+                                </div>
+                                <div>
+                                    <table>
+                                        <tr><td class="c1">2023-05-23 12시</td><td>525</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                                        <tr><td>2023-05-23 12시</td><td>525</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                                        <tr><td>2023-05-23 12시</td><td>525</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                                        <tr><td>2023-05-23 12시</td><td>525</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                                        <tr><td>2023-05-23 12시</td><td>525</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                                        <tr><td>2023-05-23 12시</td><td>525</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                                        <tr><td>2023-05-23 12시</td><td>525</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                                        <tr><td>2023-05-23 12시</td><td>525</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                                        <tr><td>2023-05-23 12시</td><td>525</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                                        <tr><td>2023-05-23 12시</td><td>525</td><td>326.87</td><td>100</td><td>235</td><td>305.42</td><td>0</td></tr>
+                                    </table>
+                                </div>
+                            </div>        
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>    
+</body>
+</html>
